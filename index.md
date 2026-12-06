@@ -2,7 +2,7 @@
 title: Home
 ---
 
- # WISHLIST
+# WISHLIST
 
 ## TTRPG Books
 The Monster Overhaul
